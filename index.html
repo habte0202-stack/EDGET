@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edget High School | 2026 New Curriculum</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">EDGET <span>High School</span></div>
+        <ul class="nav-links">
+            <li><a href="#new-curriculum">Textbooks</a></li>
+            <li><a href="#video-lessons">Video Lessons</a></li>
+            <li><a href="#ai-tutor">AI Tutor</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Ethiopian New Curriculum Portal</h1>
+            <p>Access Grade 9-12 Chemistry Textbooks and Organic Chemistry Lectures.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <!-- NEW CURRICULUM TEXTBOOKS SECTION -->
+        <section id="new-curriculum" class="section">
+            <h2 class="section-header"><i class="fa-solid fa-book-open"></i> Grade 9-12 New Curriculum Books</h2>
+            <div class="pdf-container">
+                <div class="pdf-row">
+                    <span>Grade 9 Chemistry (New Curriculum)</span>
+                    <a href="https://fetena.net/books/grade-9/chemistry" target="_blank" class="download-link">Download <i class="fa-solid fa-download"></i></a>
+                </div>
+                <div class="pdf-row">
+                    <span>Grade 10 Chemistry (New Curriculum)</span>
+                    <a href="https://fetena.net/books_asset/books_27/collection/grade%2010-chemistry_fetena_net_5f24.pdf" target="_blank" class="download-link">Download <i class="fa-solid fa-download"></i></a>
+                </div>
+                <div class="pdf-row">
+                    <span>Grade 11 Chemistry (New Curriculum)</span>
+                    <a href="fetena.net" target="_blank" class="download-link">Download <i class="fa-solid fa-download"></i></a>
+                </div>
+                <div class="pdf-row">
+                    <span>Grade 12 Chemistry (New Curriculum)</span>
+                    <a href="https://fetena.net/books/grade-12/chemistry" target="_blank" class="download-link">Download <i class="fa-solid fa-download"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEO LESSONS SECTION -->
+        <section id="video-lessons" class="section">
+            <h2 class="section-header"><i class="fa-solid fa-video"></i> Organic Chemistry & Unit Lectures</h2>
+            <div class="video-grid">
+                <!-- Video 1: Grade 12 Intro -->
+                <article class="card">
+                    <div class="video-wrapper">
+                        <iframe src="www.youtube.com" title="G12 Intro" allowfullscreen></iframe>
+                    </div>
+                    <div class="card-content">
+                        <h3>G12 Chemistry Intro (New)</h3>
+                        <p>Education for Ethiopia - Saquama Channel</p>
+                        <button class="action-btn" onclick="showSummary('vid1')">AI Summarize</button>
+                        <p id="vid1" class="summary-text">Overview of the new Grade 12 curriculum focusing on Acid-Base and Organic Chem.</p>
+                    </div>
+                </article>
+
+                <!-- Video 2: Organic Chemistry Polymers -->
+                <article class="card">
+                    <div class="video-wrapper">
+                        <iframe src="www.youtube.com" title="Polymers" allowfullscreen></iframe>
+                    </div>
+                    <div class="card-content">
+                        <h3>G12 Unit 4: Polymers</h3>
+                        <p>Detailed tutorial on Polymerization and Application.</p>
+                        <button class="action-btn" onclick="showSummary('vid2')">AI Summarize</button>
+                        <p id="vid2" class="summary-text">Covers thermoplastics vs thermosetting polymers based on new curriculum.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- AI TUTOR (GEMINI POWERED) -->
+        <section id="ai-tutor" class="section">
+            <div class="ai-interface">
+                <div class="ai-header"><i class="fa-solid fa-robot"></i> Edget AI Assistant</div>
+                <div id="chat-box" class="chat-display">
+                    <p class="ai-msg">Ask me about specific units in the Grade 9-12 New Curriculum books.</p>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="user-query" placeholder="e.g. What is Unit 1 in Grade 12?">
+                    <button onclick="runTutor()"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
